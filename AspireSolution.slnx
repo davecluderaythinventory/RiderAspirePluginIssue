@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="AspireStarter.ApiService/AspireStarter.ApiService.csproj" />
+  <Project Path="AspireStarter.AppHost/AspireStarter.AppHost.csproj" />
+  <Project Path="AspireStarter.ServiceDefaults/AspireStarter.ServiceDefaults.csproj" />
+  <Project Path="AspireStarter.TestHelpers/AspireStarter.TestHelpers.csproj" />
+  <Project Path="AspireStarter.Tests.One/AspireStarter.Tests.One.csproj" />
+  <Project Path="AspireStarter.Tests.Two/AspireStarter.Tests.Two.csproj" />
+  <Project Path="AspireStarter.Web/AspireStarter.Web.csproj" />
+</Solution>
